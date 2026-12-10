@@ -15,7 +15,7 @@ const Tag = sequelize.define('Tag', {
 	},
 
 	tag: {
-		type: DataTypes.STRING,
+		type: DataTypes.STRING(30),
 		unique: true,
 		allowNull: true
 	}

@@ -19,7 +19,7 @@ const Purchase = sequelize.define('Purchase', {
 		type: DataTypes.STRING(20),
 		allowNull: false
 	},
-	issue_date: { // feche de emision
+	issue_date: { // fecha de emision
 		type: DataTypes.DATEONLY,
 		allowNull: false
 	},

@@ -61,3 +61,16 @@ Product.belongsToMany(Supplier, {
 	through: SupplierProduct,
 	foreignKey: "product_id"
 });
+
+// Relacion de product con tags
+import Tag from './tag.js';
+
+Product.belongsToMany(Tag, {
+    through: ProductTag,
+    foreignKey: 'id_product'
+});
+
+Tag.belongsToMany(Product, {
+    through: ProductTag,
+    foreignKey: 'id_tag'
+});

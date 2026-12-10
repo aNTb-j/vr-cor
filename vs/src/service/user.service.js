@@ -24,7 +24,6 @@ export const createUserService = async (userData) => {
 	return await User.create(normalizedData);
 };
 
-
 export const updateUserService = async (user_id, updateData) => {
 	const user = await User.findByPk(user_id);
 
